@@ -52,14 +52,17 @@ touching the actual ROM zip files.
 - 📄 `LICENSE.txt` (separate MIT license file)
 - 📄 `Readme.txt` (this documentation file)
 - 📂 `Samples` (separate folder of sample gamelist inputs):
-  - `ClrMamePro.dat` (ClrMamePro ROM database format used across
-    MAME and FinalBurn Neo sets to track ROM names and CRC hashes)
-  - `LogiqxXMLDAT.dat` (Logiqx XML DAT schema widely used by ROM
-    managers and curated sets such as Tiny Best Set: GO!)
-  - `mame.csv` (CSV game list from Tiny Best Set: GO!, converted to
-    XML for renaming ROM entries in Playnite via MAME Utility)
-  - `mame-index.json` (structured JSON game index format commonly
-    paired with handheld frontends and ROM packs)
+  - `ClrMamePro.dat` (minimal ClrMamePro DAT test template with 3
+    sample entries; format used across MAME and FinalBurn Neo
+    sets to track ROM names and CRC hashes)
+  - `LogiqxXMLDAT.dat` (minimal Logiqx XML DAT test template with 3
+    sample entries; schema widely used by ROM managers and curated
+    sets such as Tiny Best Set: GO!)
+  - `mame.csv` (CSV game list of 39,495 titles from Tiny Best Set:
+    GO!; can be converted to XML for renaming ROM entries using
+    Playnite's MAME Utility addon)
+  - `mame-index.json` (structured JSON game index of 43,050 titles
+    cached by Playnite's MAME DAT Metadata addon)
 
 ---
 
