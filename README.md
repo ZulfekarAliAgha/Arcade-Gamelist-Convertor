@@ -142,3 +142,17 @@ VERSION: v0.79 by Zulali 12/12/2026
 ### 📝 Changelog
 
 - v0.79 (12/12/2026): Initial baseline release.
+
+---
+
+## 🖥️ Screenshots
+
+![](./Arcade%20Gamelist%20Convertor%20v0.79%20%5BConvertor%5D.png)
+
+> **1. Convertor — Start Prompt (`Convertor.cmd`):** Scans the script folder, lists all detected `DAT`, `JSON`, and `CSV` input files with the total file count, and prompts `Do you want to start conversion? (Y/N):`.
+
+<br>
+
+![](./Arcade%20Gamelist%20Convertor%20v0.79%20%5BConvertor%5D%20Success.png)
+
+> **2. Convertor — Completed (`Convertor.cmd`):** Displays each generated `.xml` file with converted title counts, prints the overall conversion summary, and confirms `Conversion completed successfully.`
