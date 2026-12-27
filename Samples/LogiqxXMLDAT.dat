@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<datafile>
+  <header>
+    <name>MAME Test Collection</name>
+    <description>Logiqx DAT Test</description>
+    <version>1.0</version>
+  </header>
+
+  <game name="pacman">
+    <description>Pac-Man</description>
+    <rom name="pacman.6e" size="4096" crc="A1B2C3D4"/>
+  </game>
+
+  <game name="galaga">
+    <description>Galaga</description>
+    <rom name="galaga.1" size="2048" crc="12345678"/>
+  </game>
+
+  <game name="donkeykong">
+    <description>Donkey Kong</description>
+    <rom name="dk.5e" size="2048" crc="87654321"/>
+  </game>
+</datafile>

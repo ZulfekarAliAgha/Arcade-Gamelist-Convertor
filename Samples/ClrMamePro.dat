@@ -1,0 +1,47 @@
+clrmamepro (
+    name "MAME Test Collection"
+    description "ClrMamePro DAT Test"
+    version 1.0
+    author "Test"
+)
+
+game (
+    name invaders
+    description "Space Invaders"
+    year 1978
+    manufacturer "Midway"
+    rom (
+        name invaders.h
+        size 2048
+        crc 734f5ad8
+    )
+    rom (
+        name invaders.g
+        size 2048
+        crc 6bfaca4a
+    )
+)
+
+game (
+    name invadpt2
+    description "Space Invaders Part II (Taito)"
+    year 1980
+    manufacturer "Taito"
+    rom (
+        name pv.01
+        size 2048
+        crc 7288a511
+    )
+)
+
+game (
+    name galaga
+    description "Galaga"
+    year 1981
+    manufacturer "Namco"
+    rom (
+        name 2600b.bin
+        size 2048
+        crc aabbccdd
+    )
+)
